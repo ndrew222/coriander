@@ -54,7 +54,7 @@ The build system (`configure.in`, `Makefile.am`) currently looks for `libgnomeui
   ```
 - [ ] **1.2** In `configure.in`, remove or replace the `AM_GLIB_GNU_GETTEXT` macro. Use `IT_PROG_INTLTOOL` or plain `gettext` instead, or remove i18n support temporarily if it blocks progress.
 - [ ] **1.3** In `src/Makefile.am`, confirm that `@PACKAGE_CFLAGS@` and `@PACKAGE_LIBS@` are still referenced in `INCLUDES` and `coriander_LDADD`. These will now pick up GTK3 flags automatically.
-- [ ] **1.4** Remove the `-lgthread-2.0` link flag from `coriander_LDADD` — this is a GNOME 2 / old GLib artefact. Thread support is built into GLib 2.32+.
+- [ ] **1.4** Remove the `-lgthread-2.0` link flag from `coriander_LDADD` — this is a GNOME 2 / old GLib artifact. Thread support is built into GLib 2.32+.
 - [ ] **1.5** Run `./autogen.sh && ./configure` and confirm `configure` now finds `gtk+-3.0` without error.
 - [ ] **1.6** Run `make` and collect the full list of compiler errors. These are the roadmap for Phases 2–6.
 
